@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOSETCYCLE Preloved Fashion Marketplace - Buy & Sell Clothing</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">CLOSETCYCLE</a>
+            </div>
+            
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Search clothing...">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="nav-menu">
+                <a href="#" id="navLogin" class="nav-link">Login</a>
+                <a href="#" id="navRegister" class="nav-link">Register</a>
+                <a href="/messages.html" id="navMessages" class="nav-link" style="display: none;">Messages</a>
+                <a href="#" id="navProfile" class="nav-link" style="display: none;">Profile</a>
+                <a href="#" id="navLogout" class="nav-link" style="display: none;">Logout</a>
+                <a href="/create-listing" class="nav-btn">Post Ad</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="filters-container">
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="Men">Men</option>
+                    <option value="Women">Women</option>
+                    <option value="Kids">Kids</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="minPrice">Min Price:</label>
+                <input type="number" id="minPrice" placeholder="0">
+            </div>
+
+            <div class="filter-group">
+                <label for="maxPrice">Max Price:</label>
+                <input type="number" id="maxPrice" placeholder="10000">
+            </div>
+
+            <div class="filter-group">
+                <label for="sizeFilter">Size:</label>
+                <select id="sizeFilter">
+                    <option value="">All Sizes</option>
+                    <option value="XS">XS</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                    <option value="One Size">One Size</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="conditionFilter">Condition:</label>
+                <select id="conditionFilter">
+                    <option value="">All Conditions</option>
+                    <option value="New">New</option>
+                    <option value="Like New">Like New</option>
+                    <option value="Good">Good</option>
+                    <option value="Fair">Fair</option>
+                </select>
+            </div>
+
+            <button id="filterBtn" class="filter-btn">Apply Filters</button>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="products-container">
+            <div id="productsGrid" class="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Login -->
+    <div id="loginModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" id="loginClose">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 20px;">Login to Closet</h2>
+            <form id="modalLoginForm">
+                <div style="margin-bottom: 15px;">
+                    <label for="modalEmail">Email:</label>
+                    <input type="email" id="modalEmail" name="email" required>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="modalPassword">Password:</label>
+                    <input type="password" id="modalPassword" name="password" required>
+                </div>
+                <button type="submit" style="width: 100%; padding: 10px; background-color: #ff6b35; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">Login</button>
+                <div id="modalLoginMessage" style="margin-top: 10px; text-align: center; font-size: 14px;"></div>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Don&apos;t have an account? <a href="#" id="switchToRegister" style="color: #ff6b35; cursor: pointer;">Register here</a></p>
+        </div>
+    </div>
+
+    <!-- Modal for Register -->
+    <div id="registerModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" id="registerClose">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 20px;">Register with Closet</h2>
+            <form id="modalRegisterForm">
+                <div style="margin-bottom: 15px;">
+                    <label for="modalRegName">Full Name:</label>
+                    <input type="text" id="modalRegName" name="name" required>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="modalRegEmail">Email:</label>
+                    <input type="email" id="modalRegEmail" name="email" required>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="modalRegPassword">Password:</label>
+                    <input type="password" id="modalRegPassword" name="password" required>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="modalRegPhone">Phone:</label>
+                    <input type="tel" id="modalRegPhone" name="phone">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="modalRegLocation">Location:</label>
+                    <input type="text" id="modalRegLocation" name="location">
+                </div>
+                <button type="submit" style="width: 100%; padding: 10px; background-color: #ff6b35; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">Register</button>
+                <div id="modalRegisterMessage" style="margin-top: 10px; text-align: center; font-size: 14px;"></div>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Already have an account? <a href="#" id="switchToLogin" style="color: #ff6b35; cursor: pointer;">Login here</a></p>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productDetailModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 800px; max-height: 90vh; overflow-y: auto;">
+            <span class="close" id="productDetailClose">&times;</span>
+            <div id="productDetailContent" style="padding: 20px;">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Seller Modal -->
+    <div id="contactSellerModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close" id="contactSellerClose">&times;</span>
+            <h2 style="margin-top: 0; color: var(--text-color);">Contact Seller</h2>
+            <div id="contactSellerContent">
+                <!-- Seller info and message form will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

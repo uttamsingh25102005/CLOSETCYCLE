@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Sharma",
+    "email": "arjun@example.in",
+    "password": "password123",
+    "phone": "9876543210",
+    "location": "Mumbai",
+    "createdAt": "2026-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Priya Patel",
+    "email": "priya@example.in",
+    "password": "password123",
+    "phone": "9876543211",
+    "location": "Delhi",
+    "createdAt": "2026-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "UTTAM NEGI",
+    "email": "negisinghuttam34@gmail.com",
+    "password": "password123",
+    "phone": "9876543212",
+    "location": "OPEN AUDI",
+    "createdAt": "2026-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Praveen",
+    "email": "praveen@gmail.com",
+    "password": "hello1234",
+    "phone": "6543219870",
+    "location": "delhi",
+    "createdAt": "2026-04-01T05:21:46.385Z"
+  },
+  {
+    "id": 5,
+    "name": "Ankesh Singh",
+    "email": "ankesh@gmail.com",
+    "password": "hello1234",
+    "phone": "7820005845",
+    "location": "Roorkee",
+    "createdAt": "2026-04-01T06:54:52.422Z"
+  },
+  {
+    "id": 6,
+    "name": "Ansul Topal",
+    "email": "ansul@gmail.com",
+    "password": "654987123",
+    "phone": "9548530646",
+    "location": "East Hopetown",
+    "createdAt": "2026-04-01T10:07:36.063Z"
+  }
+]

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - Closet</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">Closet</a>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/messages.html" class="nav-link active">Messages</a>
+                <a href="#" id="navLogin" class="nav-link">Login</a>
+                <a href="#" id="navRegister" class="nav-link">Register</a>
+                <a href="/profile.html" id="navProfile" class="nav-link" style="display: none;">Profile</a>
+                <a href="#" id="navLogout" class="nav-link" style="display: none;">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div style="max-width: 1000px; margin: 40px auto;">
+            <h1 style="margin-bottom: 30px; color: var(--text-color);">Messages</h1>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <!-- Conversations List -->
+                <div>
+                    <h2 style="font-size: 18px; margin-bottom: 20px; color: var(--text-color);">Conversations</h2>
+                    <div id="conversationsList" style="border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden;">
+                        <p style="padding: 20px; text-align: center; color: #999;">No conversations yet</p>
+                    </div>
+                </div>
+                
+                <!-- Message Thread -->
+                <div>
+                    <h2 style="font-size: 18px; margin-bottom: 20px; color: var(--text-color);">Messages</h2>
+                    <div id="messageThread" style="border: 1px solid #e0e0e0; border-radius: 8px; height: 400px; display: flex; flex-direction: column;">
+                        <div style="flex: 1; padding: 20px; overflow-y: auto;" id="messagesContainer">
+                            <p style="text-align: center; color: #999;">Select a conversation to view messages</p>
+                        </div>
+                        <form id="replyForm" style="display: none; padding: 15px; border-top: 1px solid #e0e0e0; display: flex; gap: 10px;">
+                            <input type="text" id="replyMessage" placeholder="Type your reply..." style="flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 6px;">
+                            <button type="submit" style="padding: 10px 20px; background-color: var(--primary-color); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600;">Send</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/messages.js"></script>
+</body>
+</html>
